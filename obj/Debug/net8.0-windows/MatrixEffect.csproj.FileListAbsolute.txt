@@ -1,0 +1,14 @@
+D:\EfeitoMatrix\obj\Debug\net8.0-windows\MatrixEffect.GeneratedMSBuildEditorConfig.editorconfig
+D:\EfeitoMatrix\obj\Debug\net8.0-windows\MatrixEffect.AssemblyInfoInputs.cache
+D:\EfeitoMatrix\obj\Debug\net8.0-windows\MatrixEffect.AssemblyInfo.cs
+D:\EfeitoMatrix\obj\Debug\net8.0-windows\MatrixEffect.csproj.CoreCompileInputs.cache
+D:\EfeitoMatrix\bin\Debug\net8.0-windows\MatrixEffect.exe
+D:\EfeitoMatrix\bin\Debug\net8.0-windows\MatrixEffect.deps.json
+D:\EfeitoMatrix\bin\Debug\net8.0-windows\MatrixEffect.runtimeconfig.json
+D:\EfeitoMatrix\bin\Debug\net8.0-windows\MatrixEffect.dll
+D:\EfeitoMatrix\bin\Debug\net8.0-windows\MatrixEffect.pdb
+D:\EfeitoMatrix\obj\Debug\net8.0-windows\MatrixEffect.dll
+D:\EfeitoMatrix\obj\Debug\net8.0-windows\refint\MatrixEffect.dll
+D:\EfeitoMatrix\obj\Debug\net8.0-windows\MatrixEffect.pdb
+D:\EfeitoMatrix\obj\Debug\net8.0-windows\MatrixEffect.genruntimeconfig.cache
+D:\EfeitoMatrix\obj\Debug\net8.0-windows\ref\MatrixEffect.dll
